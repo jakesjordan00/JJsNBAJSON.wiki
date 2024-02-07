@@ -1,5 +1,3 @@
-### Welcome to the JJsNBAJSON wiki!
-
 # Introduction
 This code will need the user to set up a few things before it becomes functional. 
 1. Please see the SQL folder and first create the database we will be using, the tables, then the stored procedures. 
